@@ -1,4 +1,3 @@
-Welcome to the ImmutableProgrammingTraining wiki!
 
 Objectives
 * Teach them about records
